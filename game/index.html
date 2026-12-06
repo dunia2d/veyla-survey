@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Veyla Survey — a space exploration game</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="hud-top">
+    <div class="stat"><span class="label">FUEL</span><div id="fuel-wrap"><div id="fuel-fill"></div></div><span class="value" id="fuel-num">100%</span></div>
+    <div class="stat"><span class="label">TIME</span><span class="value" id="time-num">6:00</span></div>
+    <div id="objective">Survey the Reach</div>
+    <div class="stat"><span class="label">SCORE</span><span class="value" id="score-num">0</span></div>
+    <div class="stat"><span class="label">SURVEY</span><span class="value" id="survey-num">0%</span></div>
+    <div id="scan-state">SCAN READY [E]</div>
+  </div>
+
+  <div id="hud-right">
+    <canvas id="minimap" width="190" height="190"></canvas>
+    <div id="waypoint-info">Click the map to set a waypoint</div>
+    <div id="log-panel">
+      <h2>SHIP LOG</h2>
+      <ul id="log-list"></ul>
+    </div>
+  </div>
+
+  <div id="banner"></div>
+
+  <div id="chart-wrap"><canvas id="chart" width="760" height="640"></canvas></div>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <h1 id="overlay-title"></h1>
+      <p id="overlay-body"></p>
+      <p id="overlay-hint"></p>
+    </div>
+  </div>
+
+  <div id="hud-bottom">
+    <span>WASD / arrows — thrust &nbsp;·&nbsp; E — scan &nbsp;·&nbsp; C — star chart &nbsp;·&nbsp; click — waypoint &nbsp;·&nbsp; P — pause</span>
+    <button id="mute-btn" type="button">sound on</button>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
